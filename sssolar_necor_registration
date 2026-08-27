@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sun Son Solar — Register</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <h1>☀️ Sun Son Solar</h1>
+            <h2>Registration</h2>
+            <form id="registerForm">
+               <br> <div class="form-group">
+                    <label>Full Name</label>
+                    <input type="text" id="fullname" required>
+                </div> <br/>
+
+               <br>  <div class="form-group">
+                    <label>Email</label>
+                    <input type="email" id="email" required>
+                </div> <br>
+
+                <br> <div class="form-group">
+                    <label>Phone</label>
+                    <input type="tel" id="phone" required>
+                </div><br> 
+
+                <br> <div class="form-group">
+                    <label>Password</label>
+                    <input type="password" id="password" required>
+                </div><br> 
+
+                <br> <div class="form-group">
+                    <label>Confirm Password</label>
+                    <input type="password" id="confirmPassword" required>
+                </div><br> 
+
+                <button type="submit" class="btn">Register</button>
+                <p>Already have an account? <a href="index.html">Login here</a></p>
+            </form>
+            
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
